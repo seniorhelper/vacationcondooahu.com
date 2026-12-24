@@ -76,14 +76,14 @@
     --warm: #e8d5b7;
     --ocean: #2a6b8a;
     --teal: #1a9b8a;
-    --coral: #e86b4a;
+    --coral: #b54a2c;
     --gold: #d4a843;
     --ink: #1c1410;
     --light-ink: #4a3728;
     --canvas-cream: #faf6ef;
     --paint-blue: #3b82c4;
     --paint-green: #4caf78;
-    --paint-coral: #e86b4a;
+    --paint-coral: #b54a2c;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -660,7 +660,7 @@
 
   .article-byline {
     font-size: 0.88rem;
-    color: rgba(28,20,16,0.5);
+    color: rgba(28,20,16,0.68);
     border-bottom: 1px solid rgba(0,0,0,0.1);
     padding-bottom: 16px;
     margin-bottom: 20px;
@@ -857,7 +857,14 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZC72SCS214');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <script src="/lead-send.js" defer></script>
-</head>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<meta property="og:image" content="https://vacationcondooahu.com/og-card.jpg">
+<style>/* readability */.studio-footer,body>p,body>p a,.zw-heart a{color:#b9a898!important}</style></head>
 <body>
 
 <div class="lamp-glow"></div>
@@ -879,7 +886,7 @@
       <svg class="painter-svg" viewBox="0 0 140 220" xmlns="http://www.w3.org/2000/svg" id="painter">
         <!-- Beret -->
         <ellipse cx="70" cy="34" rx="28" ry="12" fill="#c45533"/>
-        <circle cx="70" cy="28" r="22" fill="#e86b4a"/>
+        <circle cx="70" cy="28" r="22" fill="#b54a2c"/>
         <circle cx="84" cy="26" r="5" fill="#c45533"/>
 
         <!-- Face -->
@@ -900,7 +907,7 @@
           <!-- Smock collar -->
           <path d="M60 75 L70 85 L80 75" stroke="#1a4a62" stroke-width="2" fill="none"/>
           <!-- Paint blobs on smock -->
-          <circle cx="62" cy="100" r="4" fill="#e86b4a" opacity="0.7"/>
+          <circle cx="62" cy="100" r="4" fill="#b54a2c" opacity="0.7"/>
           <circle cx="75" cy="115" r="3" fill="#d4a843" opacity="0.7"/>
           <circle cx="58" cy="118" r="2.5" fill="#3b82c4" opacity="0.7"/>
           <!-- Pants -->
@@ -1054,7 +1061,7 @@
         <div class="bar-chart" id="barChart">
           <div class="bar-row">
             <div class="bar-label">vacation condo oahu</div>
-            <div class="bar-track"><div class="bar-fill" data-pct="88" data-val="8,800" style="background:linear-gradient(to right,#e86b4a,#c45533)"></div></div>
+            <div class="bar-track"><div class="bar-fill" data-pct="88" data-val="8,800" style="background:linear-gradient(to right,#b54a2c,#c45533)"></div></div>
           </div>
           <div class="bar-row">
             <div class="bar-label">vacation rentals oahu</div>
@@ -1172,7 +1179,7 @@
 
 </div>
 
-<div class="studio-footer">© 2026 Eye To Ad Media · eyetoad.com · A placeholder canvas — something beautiful is being built here.</div>
+<div class="studio-footer">© 2026 Eye To Ad Media · eyetoad.com</div>
 
 <script>
 // ─── SCROLL REVEAL ───
@@ -1256,7 +1263,7 @@ function drawLineChart() {
   pts.forEach((p, i) => {
     ctx.beginPath();
     ctx.arc(p.x, p.y, 3.5, 0, Math.PI * 2);
-    ctx.fillStyle = data[i] >= 90 ? '#e86b4a' : '#d4a843';
+    ctx.fillStyle = data[i] >= 90 ? '#b54a2c' : '#d4a843';
     ctx.fill();
     ctx.strokeStyle = '#1a1008';
     ctx.lineWidth = 1.5;
@@ -1295,7 +1302,7 @@ document.getElementById('painter').addEventListener('click', function() {
 });
 </script>
 <script>
-/* Lead form + email plumbing: address assembled at runtime, FormSubmit AJAX */
+/* Lead form + email plumbing: address assembled at runtime, our lead server */
 (function(){
   var t0=Date.now();
   function addr(el){return atob(el.getAttribute('data-a'))+String.fromCharCode(64)+atob(el.getAttribute('data-b'));}
@@ -1313,7 +1320,7 @@ document.getElementById('painter').addEventListener('click', function() {
       var req=f.querySelectorAll('[required]');
       for(var i=0;i<req.length;i++){var r=req[i];var empty=(r.type==='checkbox'||r.type==='radio')?!r.checked:!String(r.value||'').trim();if(empty){say('Please fill in the required fields.');try{r.focus();}catch(e){}return;}}
       var btn=f.querySelector('[type="submit"]');if(btn)btn.disabled=true;
-      fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+      fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
         .then(function(res){if(!res.ok)throw new Error('bad');return res.json();})
         .then(function(j){if(j&&(j.success===false||j.success==='false'))throw new Error('bad');say("Sent. We'll get back to you shortly.",true);f.reset();})
         .catch(function(){say('That did not go through. Please call 1-800-481-8638.');})
@@ -1324,6 +1331,7 @@ document.getElementById('painter').addEventListener('click', function() {
 </script>
 <p style="text-align:center;font-size:.85rem;margin:12px 0"><a href="/oahu-vacation-rental-rules/" style="color:inherit">Oahu vacation rental rules</a> · <a href="/best-areas-for-oahu-condo-stays/" style="color:inherit">Best areas for condo stays</a> · <a href="/privacy/" style="color:inherit">Privacy Policy</a> · <a href="/sitemap/" style="color:inherit">Sitemap</a></p>
 <!-- zw-heart -->
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 <div class="zw-heart" style="text-align:center;padding:14px 12px 18px;font:14px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:transparent">
 <a href="https://eyetoad.com/" style="display:inline-flex;align-items:center;gap:8px;color:#333;text-decoration:none;font-weight:600"><span class="zw-beat" aria-hidden="true" style="display:inline-block;color:#e11d2e;font-size:18px">&#10084;</span><span>Need a website?</span></a>
 <style>.zw-beat{animation:zwbeat 1.2s ease-in-out infinite}@keyframes zwbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.zw-beat{animation:none}}</style>
